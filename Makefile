@@ -97,7 +97,7 @@ modernize:
 		set -e; \
 		\
 		echo '> Running modernize...'; \
-		go run golang.org/x/tools/go/analysis/passes/modernize/cmd/modernize@v0.52.0 -fix ./...; \
+		go run golang.org/x/tools/go/analysis/passes/modernize/cmd/modernize@v0.53.0 -fix ./...; \
 	)
 
 TEST_PACKAGES ?= '$(ROOT)/...'

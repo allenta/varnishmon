@@ -1,3 +1,30 @@
+- ?:
+    + Updated dependencies:
+        * Dev & CI environments:
+            - DuckDB: 2.0.0 → 2.0.1.
+            - Go: 1.27.3 → 1.27.4.
+            - Node.js: 26.13.0 → 26.14.0.
+            - uv: 0.13.7 → 0.13.13.
+        * Go:
+            - modernize: v0.52.0 → v0.53.0.
+            - duckdb-go/v2: v2.20000.0 → v2.20001.0.
+            - gin-contrib/gzip: v1.2.9 → v1.2.10.
+            - gin-contrib/pprof: v1.5.7 → v1.5.8.
+            - mcp-go: v1.5.0 → v1.7.0.
+            - x/sys: v0.49.0 → v0.50.0.
+        * Node.js:
+            - @eslint-react/eslint-plugin: 5.28.8 → 5.30.8.
+            - @types/react: 19.3.0 → 19.3.3.
+            - bootstrap: 5.3.8 → 5.3.9.
+            - eslint: 10.14.0 → 10.16.0.
+            - eslint-config-prettier: 10.1.8 → 10.1.9.
+            - eslint-plugin-react-refresh: 0.5.7 → 0.5.8.
+            - globals: 17.14.0 → 17.15.0.
+            - plotly.js-basic-dist: 4.2.0 → 4.3.1.
+            - prettier: 3.9.10 → 3.10.2.
+            - sass-embedded: 1.107.1 → 1.108.2.
+            - vite: 8.3.5 → 8.4.1.
+
 - 0.8.14-1 (2026-11-24):
     + Replaced `eslint-plugin-react` & `eslint-plugin-react-hooks` with [`@eslint-react/eslint-plugin`](https://github.com/Rel1cx/eslint-react), unblocking the upgrade to ESLint 10 ([jsx-eslint/eslint-plugin-react#3977](https://github.com/jsx-eslint/eslint-plugin-react/issues/3977)).
         * Fixed issues reported by the new lint rules.

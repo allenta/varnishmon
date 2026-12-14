@@ -33,7 +33,7 @@
     "sass-embedded": "1.108.2",
     "vite": "8.4.1",
     "vite-plugin-eslint": "1.8.1",
-    "vite-plugin-minify": "3.0.0",
+    "vite-plugin-minify": "4.0.0",
     "vite-plugin-static-copy": "4.1.1"
   }
 }
